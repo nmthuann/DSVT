@@ -1,0 +1,25 @@
+24
+15570273,Dinh Tuan,Anh,Nam
+15570244,Le Thi Hoang,Anh,Nu
+15570347,Nguyen Hong,Anh,Nu
+15570481,Ho Van,Ba,Nam
+15570368,Nguyen Thi,Cam,Nu
+15570436,Ly Anh ,Giang,Nam
+15570281,Nguyen Thi Anh,Hoa,Nu
+15570403,Le Ba ,Khanh,Nam
+15570249,Nguyen Anh Tuan,Kiet,Nam
+15570305,Nguyen Van,Lam,Nam
+15570283,Nguyen Thi,Lanh,Nu
+15570409,Hong Van,Lieu,Nam
+15570524,Nguyen Thi Hoang,Linh,Nu
+15570485,Nguyen Thi Tu,Linh,Nu
+15570583,Nguyen Anh,Long,Nam
+15570223,Nguyen Thi,Luong,Nu
+15570359,Nguyen Tuan,Luong,Nam
+15570565,Le Anh,Tai,Nam
+15570306,Tran Van,Tao,Nam
+15570434,Nguyen Si,Tien,Nam
+15570317,Tran Van,Tien,Nam
+15570401,Ho Thi Thu,Trang,Nu
+15570133,Nguyen Thanh,Trung,Nam
+15570329,Li Mac,Xau,Nu

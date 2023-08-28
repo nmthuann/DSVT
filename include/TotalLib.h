@@ -1,0 +1,11 @@
+#pragma once
+#include <cstdlib>
+#include <ctime>
+#include <conio.h>
+#include <sstream>
+#include <string>
+#include <string.h>
+#include <iostream>
+#include <math.h>
+#include <fstream>
+#include "XetMau.h"
